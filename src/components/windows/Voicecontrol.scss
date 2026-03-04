@@ -1,0 +1,60 @@
+.voice-control {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 260px;
+  background: rgba(30, 30, 30, 0.85);
+  backdrop-filter: blur(15px);
+  border-radius: 14px;
+  padding: 15px;
+  color: #ffffff;
+  font-size: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 9999;
+
+  p {
+    margin: 6px 0;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 6px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+
+  button:nth-child(3) {
+    background-color: #0a84ff;
+    color: white;
+
+    &:hover {
+      background-color: #0066cc;
+      transform: scale(1.03);
+    }
+  }
+
+  button:nth-child(4) {
+    background-color: #ff453a;
+    color: white;
+
+    &:hover {
+      background-color: #cc2f26;
+      transform: scale(1.03);
+    }
+  }
+
+  button:nth-child(5) {
+    background-color: #3a3a3a;
+    color: white;
+
+    &:hover {
+      background-color: #555;
+    }
+  }
+}

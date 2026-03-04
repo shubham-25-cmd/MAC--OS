@@ -1,0 +1,47 @@
+.dock {
+  display: flex;
+  gap: 12px;
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(62, 62, 62, 0.7);
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  backdrop-filter: blur(8px);
+}
+
+.icon {
+  padding: 0.65rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+   background-color: transparent;
+  transition: transform 0.2s ease;
+}
+
+.icon img {
+  width: 36px;
+  height: 36px;
+   pointer-events: none; 
+}
+
+.icon:hover {
+   background-color: red;
+  transform: scale(1.2) translateY(-20%);
+}
+.icon:hover+.icon,
+.icon:has(+ .icon:hover){
+  transform: scale(1.1) translateY(-10%);
+}
+/* Individual icon colors */
+.github { background: black; }
+.note { background: linear-gradient(to bottom, #a68240, #8c6a2f); }
+.pdf { background: #e74c3c; }
+.calendar { background: #3498db; }
+.spotify { background: #1db954; }
+.mail { background: #2980b9; }
+.link { background: #7f8c8d; }
+.cli { background: #2c3e50; }

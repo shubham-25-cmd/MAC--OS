@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "image": "https://picsum.photos/600/400?random=1",
+    "title": "MacOS Terminal UI",
+    "description": "A draggable and resizable macOS-style terminal window built using React and react-rnd.",
+    "tags": ["React", "SCSS", "UI Design", "react-rnd"],
+    "repoLink": "https://github.com/shubhamkumar/macos-terminal-ui",
+    "demoLink": "https://macos-terminal-ui.vercel.app"
+  },
+  {
+    "id": 2,
+    "image": "https://picsum.photos/600/400?random=2",
+    "title": "Modern Portfolio v2",
+    "description": "A modern personal portfolio website with animations and responsive layout.",
+    "tags": ["React", "Framer Motion", "Responsive Design"],
+    "repoLink": "https://github.com/shubhamkumar/portfolio-v2",
+    "demoLink": "https://portfolio-v2.vercel.app"
+  },
+  {
+    "id": 3,
+    "image": "https://picsum.photos/600/400?random=3",
+    "title": "Admin Dashboard",
+    "description": "Interactive admin dashboard with charts, analytics, and dynamic data rendering.",
+    "tags": ["React", "TypeScript", "Chart.js"],
+    "repoLink": "https://github.com/shubhamkumar/dashboard-ui",
+    "demoLink": "https://dashboard-ui.vercel.app"
+  },
+  {
+    "id": 4,
+    "image": "https://picsum.photos/600/400?random=4",
+    "title": "Chat Application UI",
+    "description": "Real-time chat interface design with clean UI and message animations.",
+    "tags": ["React", "Firebase", "UI/UX"],
+    "repoLink": "https://github.com/shubhamkumar/chat-app-ui",
+    "demoLink": "https://chat-app-ui.vercel.app"
+  }
+]

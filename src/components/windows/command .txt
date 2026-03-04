@@ -1,0 +1,13 @@
+Command	Description	Output / Action
+help	
+Lists all available commands	Shows all commands with a description
+whoami	Shows current user	shubhamkumar
+pwd	Shows current working directory	/home/shubhamkumar
+date	Shows current date and time	e.g., Fri Mar 03 2026 15:20:10 GMT+0530 (India Standard Time)
+ls	Lists directory contents	projects.txt, skills.txt, contact.txt
+echo <text>	Prints the text you type	e.g., echo hello → hello
+cd <directory>	Change directory (not implemented)	Directory changing not implemented
+cat <filename>	Read file content	- projects.txt → Portfolio Website\nReact Dashboard\nCLI Portfolio
+- skills.txt → React\nJavaScript\nSCSS\nNode.js
+- contact.txt → Email: shubham@email.com\nGitHub: github.com/shubham
+camera	Open Camera window	Opens your draggable Camera window with webcam feed and snapshot button
